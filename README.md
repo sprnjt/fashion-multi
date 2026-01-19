@@ -77,6 +77,12 @@ python enhanced_approach4/search_enhanced.py --benchmark
 python demo.py
 ```
 
+## Dataset
+
+The system uses the [fashion-data](https://huggingface.co/datasets/suparnojit/fashion-data) dataset from Hugging Face, containing 617 fashion images generated using Google Whisk.
+
+![Fashion Dataset on Hugging Face](assets/fashion-data-hf.png)
+
 ## Approaches
 
 | Approach | Description | Best For |
@@ -86,6 +92,20 @@ python demo.py
 | **Approach 4** | InternVL3 VLM captions | Interpretable results |
 | **Enhanced A3** | + Hierarchical index + Cache | High-scale search |
 | **Enhanced A4** | + Keyword index + Cache | Fast VLM search |
+
+### Architecture Diagrams
+
+**Approach 2: Fine-tuned CLIP**
+
+![Approach 2 Architecture](assets/approach2.png)
+
+**Approach 3: Hybrid Search**
+
+![Approach 3 Architecture](assets/approach3.png)
+
+**Approach 4: VLM Caption-based Search**
+
+![Approach 4 Architecture](assets/approach4.png)
 
 ## Performance
 
